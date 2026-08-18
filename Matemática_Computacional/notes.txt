@@ -1,0 +1,53 @@
+NumPy: NumPy é uma biblioteca de código aberto usada principalmente em ciência e engenharia computacional. Criado em 2005 pelo cientista de dados Estado Unidense Travis Oliphant, a biblioteca foi criada unificando as bibliotecas Numeric e Numarray.
+
+Atualmente, NumPy é a base para algumas das principais bibliotecas que compoẽm o ecossistema científico do python:
+
+	- Pandas
+	- SciPy
+	- scikit-learn
+	- TensorFlow
+	- PyTorch
+
+ndarray: ndarray (array de N dimensões) é a estrutura de dadaos central do NumPy, e é como uma grande caixa, que guarda elementos do mesmo tipo (inteiros, floats, etc), todos organizados em uma grade de uma ou mais dimensões. Algumas das principais caracteristicas do ndarray são:
+
+	- Homogêneio: todos os elementos precisam ser do mesmo tipo de dado, diferentemente das listas em python que permite a inclusão de dados de diferentes tipos
+
+	- Tamanho fixo: no numpy, um array tem seu tamanho pré definido, sendo preciso criar um novo array caso queria aumentar
+
+	- Dimensões: um ndarray pode ter quantas dimensões o programados decidir:
+
+	import numpy as np
+
+	# 1D - vetor (1 eixo)
+	a = np.array([1 , 2 , 3])
+
+	# 2D - matriz (2 eixos: linhas e colunas)
+	b = np.array([1 , 2 , 3] , [4 , 5 , 6])
+
+	# 3D - "cubo" de dados (3 eixos)
+	c = np.array([1 , 2] , [3 , 4] , [5 , 6] , [7 , 8])
+
+Atributos importantes de um ndarraya:
+
+	np.array([[1 , 2 , 3] , [4 , 5 , 6]])
+
+		- arr.ndim -> número de dimensões (2)
+		- arr.shape -> formato (linhas, colunas) (2 , 3)
+		- arr.size -> total de elementos (6)
+		- arr.dtype -> tipo de dado (int64)
+		- arr.itemsize -> bytes ocupados por cada elemento (8)
+
+Porque usar o ndarray? : diferentemente das listas convencionais em python que guardam ponteiros para objetos dispersos na memória, o ndarray armazena os dados em bloco contíguo de memória, permitindo:
+
+	- acesso mais rápido
+	- operações vetorizadas em baixo nível (C)
+	- menor uso de memória
+
+Outras formas de criar ndarrays:
+
+	- np.zeros((3 , 3)) -> matrix 3x3 de zeros
+	- np.ones((2 , 4)) -> matriz 2x4 de uns
+	- np.arange(0 , 10 , 2) -> [0 , 2 , 4 , 6 , 8]
+	- np.linspace(0 , 1 , 5) -> cinco valores entre 0 e 1 igualmente espaçados
+	- np.raandom.rand(3 , 3) -> maatriz 3x3 com valores aleatórios
+
